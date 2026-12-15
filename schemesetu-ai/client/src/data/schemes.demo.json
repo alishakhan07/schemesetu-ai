@@ -1,0 +1,2 @@
+[{"id":"D1","name":"Demo Merit Scholarship (illustrative)","demo":true,"types":["student"],"minAge":14,"maxAge":25,"incLakh":2.5,"states":"All","edu":["school","ug"],"interest":"scholarship","docs":["income","marksheet","domicile"],"sourceUrl":null,"lastVerified":null},
+{"id":"D2","name":"Demo Inclusive Education Grant (illustrative)","demo":true,"types":["student"],"minAge":14,"maxAge":30,"incLakh":5,"states":"All","cats":["SC","ST","OBC"],"edu":["school","ug","pg"],"interest":"education","docs":["income","caste","marksheet"],"sourceUrl":null,"lastVerified":null}]
